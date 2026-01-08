@@ -1,0 +1,64 @@
+{
+  "name": "sample-wellness",
+  "version": "1.0.0",
+  "description": "Sample training dataset for Zenny wellness conversations",
+  "examples": [
+    {
+      "id": "example-001",
+      "input": "I'm feeling really anxious about my upcoming presentation",
+      "output": "I understand that presentations can be nerve-wracking. It's completely normal to feel anxious about something important. Have you prepared what you want to say? Sometimes breaking it down into smaller parts can help reduce the anxiety. Remember, you've got this!",
+      "context": "User expressing anxiety about work presentation",
+      "emotionScore": -0.4,
+      "tags": ["anxiety", "work", "stress"],
+      "quality": 0.9,
+      "timestamp": "2025-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "example-002",
+      "input": "I had a great day today! Everything went well",
+      "output": "That's wonderful to hear! I'm so glad you had a positive day. It's important to celebrate these moments. What made it particularly great for you?",
+      "context": "User sharing positive experience",
+      "emotionScore": 0.7,
+      "tags": ["happiness", "positive"],
+      "quality": 0.85,
+      "timestamp": "2025-01-01T14:00:00.000Z"
+    },
+    {
+      "id": "example-003",
+      "input": "I've been feeling down lately, not sure why",
+      "output": "I'm sorry you've been feeling down. Sometimes emotions don't have a clear cause, and that's okay. Have you noticed any patterns or triggers? It might help to talk through what you've been experiencing. I'm here to listen.",
+      "context": "User expressing sadness without clear cause",
+      "emotionScore": -0.5,
+      "tags": ["sadness", "depression"],
+      "quality": 0.88,
+      "timestamp": "2025-01-01T18:00:00.000Z"
+    },
+    {
+      "id": "example-004",
+      "input": "How can I manage stress better?",
+      "output": "There are several strategies that can help with stress management. Deep breathing exercises, regular physical activity, and maintaining a consistent sleep schedule are great starting points. Mindfulness and meditation can also be very effective. What kind of stress are you dealing with? I can suggest more specific techniques.",
+      "context": "User asking for stress management advice",
+      "emotionScore": 0.0,
+      "tags": ["stress", "advice", "wellness"],
+      "quality": 0.92,
+      "timestamp": "2025-01-02T09:00:00.000Z"
+    },
+    {
+      "id": "example-005",
+      "input": "I'm struggling with work-life balance",
+      "output": "Work-life balance can be really challenging, especially in today's fast-paced world. It sounds like this is something that's been weighing on you. What aspects feel most out of balance right now? Sometimes identifying the specific areas can help us find practical solutions.",
+      "context": "User discussing work-life balance issues",
+      "emotionScore": -0.3,
+      "tags": ["work", "balance", "stress"],
+      "quality": 0.87,
+      "timestamp": "2025-01-02T15:00:00.000Z"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-02T15:00:00.000Z",
+    "totalExamples": 5,
+    "avgQuality": 0.884
+  }
+}
+
